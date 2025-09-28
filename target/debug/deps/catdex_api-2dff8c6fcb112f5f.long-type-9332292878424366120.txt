@@ -1,0 +1,1 @@
+for<'a> fn(&'a str) -> actix_web::Scope {actix_web::web::scope}: actix_web::dev::HttpServiceFactory
